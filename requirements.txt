@@ -1,0 +1,5 @@
+numpy
+PyPDF2==3.0.1
+python-dotenv==1.0.0
+sentence-transformers==2.3.1
+requests
