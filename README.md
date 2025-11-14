@@ -242,7 +242,7 @@ SOFTWARE.
 
 - 项目主页: [GitHub Repository](https://github.com/your-username/Raginlawer)
 - 问题反馈: [Issues](https://github.com/your-username/Raginlawer/issues)
-- 邮箱: your-email@example.com
+- 邮箱: Ayacode_sudo@163.com
 
 ---
 
