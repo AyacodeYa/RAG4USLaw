@@ -1,4 +1,4 @@
-# 🇺🇸 美国宪法问答助手 (US Constitution QA Assistant)
+# 美国宪法问答助手 (US Constitution QA Assistant)
 
 基于 RAG (检索增强生成) 技术的智能美国宪法问答系统，支持本地部署，使用 Ollama 大语言模型和向量检索技术。
 
